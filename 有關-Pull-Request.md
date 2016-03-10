@@ -6,7 +6,7 @@ Pull requests let you tell others about changes you've pushed to a repository on
 
 This guide walks through the process of sending a hypothetical pull request and using the various code review and management tools to take the change to completion.
 
-<a href="https://help.github.com/articles/using-pull-requests/">其他來自 Github 的參考資料</>
+<a href="https://help.github.com/articles/using-pull-requests/">其他來自 Github 的參考資料</a>
 
 The term “pull requests” comes from the distributed nature of how many open source projects organize themselves. Instead of just pushing your changes into the repository (like you would do with a centralized repository, e.g. with Subversion), you are publishing your changes separately and ask the maintainer to pull in your changes. The maintainer then can look over the changes and do said pull.
 
