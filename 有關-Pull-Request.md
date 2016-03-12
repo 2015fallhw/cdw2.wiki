@@ -21,3 +21,5 @@ I'll fork your github repository and create a new branch for my work. Once I'm h
 團隊成員間採用 pull request 協同: http://codeinthehole.com/writing/pull-requests-and-other-good-practices-for-teams-using-github/
 
 如何提升 pull request 效益: http://blog.ploeh.dk/2015/01/15/10-tips-for-better-pull-requests/
+
+Github 如何利用 pull request 開發新功能: https://github.com/blog/1124-how-we-use-pull-requests-to-build-github
