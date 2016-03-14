@@ -54,3 +54,9 @@ pro/web.link - 由 PTC 所提供的全球資訊網應用程式介面, 讓使用�
 git remote add - git 指令的遠端新增連結, 而此一資料倉儲的對應將存在使用的本地端
 
 cdw2 目前在 OpenShift 的對應程式, http://cdw2-ladisai.rhcloud.com/option (2016springwcm At Gmail 管理)
+
+Flask Blueprint 應用範例:
+
+http://cdw2-ladisai.rhcloud.com/bg99/task0
+
+http://cdw2-ladisai.rhcloud.com/bg99/task1
