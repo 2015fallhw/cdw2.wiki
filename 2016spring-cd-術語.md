@@ -46,3 +46,11 @@ OpenShift (一種提供雲端應用程式服務的平台)
 .ssh (位於用戶 home 目錄下, 用來存放 SSH 格式資料的目錄)
 
     id_rsa (置於 .ssh 目錄下的 private key 檔案名稱)
+
+api (application programming interface) 應用程式介面
+
+pro/web.link - 由 PTC 所提供的全球資訊網應用程式介面, 讓使用者透過 Javascript 程式與 Creo Parametric 應用程式互動
+
+git remote add - git 指令的遠端新增連結, 而此一資料倉儲的對應將存在使用的本地端
+
+cdw2 目前在 OpenShift 的對應程式, http://cdw2-ladisai.rhcloud.com/option (2016springwcm At Gmail 管理)
