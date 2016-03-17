@@ -60,3 +60,70 @@ Flask Blueprint 應用範例:
 http://cdw2-ladisai.rhcloud.com/bg99/task0
 
 http://cdw2-ladisai.rhcloud.com/bg99/task1
+
+SVG - Scalable Vector Graphics
+
+Canvas
+
+WebGL
+
+Javascript
+
+Brython
+
+WSGI 
+
+API
+
+Pro/Web.Link
+
+Websocket
+
+Symbolic computation
+
+Symbol
+
+pip install sympy
+
+四個圓弧相切點的符號約束條件:
+
+x2**2 + y2**2 - 7*7 ==> x2, y2 位於圓心為 (0, 0), 半徑為 7 的圓上
+
+(x1-x2)**2+(y1-y2)**2 -40**2 ==> x2, y2 位於圓心為 (x1, y1), 半徑為 40 的圓上
+
+(x1-x3)**2+(y1-y3)**2 -40**2 ==> x3, y3 位於圓心為 (x1, y1), 半徑為 40 的圓上
+
+(x1)**2+(y1)**2 -47**2 ==> (x1, y1) 與 (0, 0) 的距離為 47
+
+(x1)**2+(y1+20)**2 -47**2 ==> (x1, y1) 與 (0, -20) 的距離為 47
+
+x2-x3 ==> x2 的值等於 x3
+
+Cango 手冊: http://www.arc.id.au/CangoUserGuide.html
+
+A
+
+rx, ry,
+
+x-rotation, x 軸的旋轉角度
+
+large-arc-flag, 是否取大圓弧, 0 表取小弧, 1 表取大弧
+
+sweep-flag, 從弧起點的右手則拇指方向, 1 表向外, 0 表向內
+
+x, y
+
+elliptical arc: 
+
+Draws and arc starting from the current point and ending at (x, y). 
+
+The ellipse has the two radii (rx, ry). 
+
+The x-axis of the ellipse is rotated by 'x-axis-rotation' relative to the x-axis of the world coordinate system. 
+
+The 'large-arc-flag' and the 'sweep-flag' together define which way the arc joins to start and end point.
+
+For Cartesian coordinate systems the 'x-axis-rotation' is measured anti-clockwise and 'sweep-flag = 1' may be interpreted as the arc sweeping in an anti-clockwise direction.
+
+For SVG coordinate systems the 'x-axis-rotation' is measured clockwise and 'sweep-flag = 1' flag may be interpreted as the arc sweeping in a clockwise direction.
+
