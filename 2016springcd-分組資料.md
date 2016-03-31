@@ -1,4 +1,4 @@
-雲端分組程式: http://simpleflask-2014openshift.rhcloud.com/option
+雲端分組程式: http://simpleflask-2014openshift.rhcloud.com/option (必須要配合以下的資料格式修改 可以刪除空白行資料)
 
 2a 
 
