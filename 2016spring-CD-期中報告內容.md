@@ -6,5 +6,8 @@
 
     各組對應的 Task1 繪圖在各組 OpenShift 程式上的連結
 
-    各組與 Task1 對應的 OnShape 3D 零組件繪圖 http://2015fallhw.github.io/cdw2/files/Bike_Chain.jpg
+    各組與 Task1 對應的 OnShape 3D 零組件繪圖 https://cmsimply-cadlab.rhcloud.com/images/Roller_Chain.png
+
+參考資料:
+https://cmsimply-cadlab.rhcloud.com/get_page?heading=2016springCD
 
