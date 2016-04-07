@@ -11,3 +11,27 @@
 參考資料:
 https://cmsimply-cadlab.rhcloud.com/get_page?heading=2016springCD
 
+基本的任務與流程:
+
+1. 確定所有組員都能將任務執行結果回報到 2015fallhw/cdw2 的  gh-pages 分支
+
+cdw2 repo gh-pages
+
+repo fork & pull request (forward & reverse)
+
+git checkout -b scrum-2-gh-pages gh-pages
+
+git pull https://github.com/scrum-2/cdw2.git gh-pages
+
+gh-pages -> two buttons (disqus)
+
+
+2. 確定所有組員在各自的 home/.ssh 目錄中都有對應的 id_rsa private key, 而且能將 2015fallhw/cdw2/ 的 master 分支, 提交推送到各組的 Openshift 應用程式
+
+openshift python3 application <- settings
+
+home/.ssh/id_rsa  <- puttygen, pageant, filezilla (python.log)
+
+3. 確定所有組員都能夠各自或協同完成零件繪圖 (2d 位於 Github 與 OpenShift, 3d 零組件位於 Onshape.
+
+
